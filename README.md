@@ -1,6 +1,7 @@
 # Personal Task Manager
 
 A task manager built with React, Vite and Tailwind CSS. Create an account, log in, and plan your day with prioritised tasks and a live progress tracker.
+https://personaltaskmanagerreact.vercel.app/
 
 ## Features
 
